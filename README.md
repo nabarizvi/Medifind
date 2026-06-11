@@ -1,2 +1,2 @@
 # Medifind
-Making medicine accessible for every Indian.
+Same medicine,better price.
